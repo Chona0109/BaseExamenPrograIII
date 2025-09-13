@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<data>
+    <usuarios>
+        <usuario>
+            <clave>111</clave>
+            <id>1</id>
+            <nombre></nombre>
+        </usuario>
+        <usuario>
+            <clave>3</clave>
+            <id>123</id>
+            <nombre></nombre>
+        </usuario>
+    </usuarios>
+</data>
